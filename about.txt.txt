@@ -3,3 +3,4 @@ graduate
 i am learning git and GitHub
 i am developing my skills in python,
 data science and web development.
+i am now learning how to collaborate with other developers using GitHub.
