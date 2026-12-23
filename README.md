@@ -20,3 +20,5 @@ I am learning how to use Git and GitHub Desktop
 
 &#x20;
 
+i successfully published my first repository on GitHub
+
